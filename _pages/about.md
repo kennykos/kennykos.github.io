@@ -6,7 +6,7 @@ description:
 
 profile:
   align: right
-  image: profile_apple.jpg
+  image: profile_ipod.jpg
   image_circular: False
   address:
 
