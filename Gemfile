@@ -1,23 +1,10 @@
 source 'https://rubygems.org'
-group :jekyll_plugins do
-    gem 'jekyll'
-    gem 'jekyll-archives'
-    gem 'jekyll-diagrams'
-    gem 'jekyll-email-protect'
-    gem 'jekyll-feed'
-    gem 'jekyll-imagemagick'
-    gem 'jekyll-minifier'
-    gem 'jekyll-paginate-v2'
-    gem 'jekyll-scholar'
-    gem 'jekyll-sitemap'
-    gem 'jekyll-link-attributes'
-    gem 'jemoji'
-    gem 'mini_racer'
-    gem 'unicode_utils'
-    gem 'webrick'
-    gem 'jekyll-github-card'
-end
-group :other_plugins do
-    gem 'httparty'
-    gem 'feedjira'
-end
+
+gem 'jekyll', '~> 4.3'
+gem 'jekyll-theme-tufte', '~> 0.3.0'
+gem 'jekyll-archives'
+gem 'jekyll-feed'
+gem 'jekyll-paginate-v2'
+gem 'jekyll-scholar'
+gem 'jekyll-sitemap'
+gem 'webrick'

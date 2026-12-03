@@ -1,30 +1,22 @@
 ---
 layout: page
-permalink: /repositories/
 title: Repositories
-description:
-nav: True
-nav_order: 3
+permalink: /repositories/
+nav_exclude: false
+weight: 3
 ---
+
 ## GitHub users
 
-{% if site.data.repositories.github_users %}
+{% for user in site.data.repositories.github_users %}
+- [{{ user }}](https://github.com/{{ user }})
+{% endfor %}
 
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for user in site.data.repositories.github_users %}
-    {% github_user user %}
-  {% endfor %}
-</div>
-{% endif %}
+## GitHub repositories
 
----
+{% for repo in site.data.repositories.github_repos %}
+### [{{ repo.name }}](https://github.com/{{ repo.name }})
 
-## GitHub Repositories
+{{ repo.contributions }}
 
-{% if site.data.repositories.github_repos %}
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for repo in site.data.repositories.github_repos %}
-    {% github_repo repo %}
-  {% endfor %}
-</div>
-{% endif %}
+{% endfor %}

@@ -6,7 +6,7 @@ layout: default
 
 {% assign books=site.books %}
 
-<h2>{{page.list_title | default: "Books" }}</h2>
+<h1>{{ page.list_title }}</h1>
 
 {{ content }}
 
@@ -16,7 +16,7 @@ layout: default
       {% assign currentdate = book.date | date: "%Y" %}
       {% if currentdate != date %}
       {% unless forloop.first %}</ul>{% endunless %}
-       <h1 id="y{{book.date | date: "%Y"}}">Reviewed in {{ currentdate }}</h1>
+       <h2 id="y{{book.date | date: "%Y"}}">Reviewed in {{ currentdate }}</h2>
 
      <ul>
      {% assign date = currentdate %}
@@ -33,7 +33,7 @@ layout: default
   {% if forloop.last %}</ul>{% endif %}
 {% endfor %}
 
-<h1>Reviews on Deck</h1>
+<h2>Reviews on Deck</h2>
 <ul>
   {% for book in books %}
     {% if book.status == "Queued" %}
@@ -48,73 +48,3 @@ layout: default
 
 
 {% endif %}
-
-<style>
-  figure {
-    display: inline-block;
-    text-align: center;
-    margin: 8px; /* adjust as needed */
-
-  }
-
-  figure img {
-    vertical-align: bottom;
-
-  }
-
-  .reading{
-    font-family: monospace;
-    color: #23212D;
-    text-transform: uppercase;
-    background-color: #f89406;
-
-  }
-
-  .finished{
-    font-family: monospace;
-    color: #23212D;
-    text-transform: uppercase;
-    background-color: #62c462;
-
-  }
-
-
-  .queued{
-    font-family: monospace;
-    color: #23212D;
-    text-transform: uppercase;
-    background-color: #9e76b5;
-
-  }
-
-  .abandoned{
-    font-family: monospace;
-    color: #23212D;
-    text-transform: uppercase;
-    background-color: #ee5f5b;
-
-  }
-
-  .interested{
-    font-family: monospace;
-    color: #23212D;
-    text-transform: uppercase;
-    background-color: #7691db;
-
-  }
-
-  .uncategorized{
-    font-family: monospace;
-    color: #23212D;
-    text-transform: uppercase;
-    background-color: #b0abb3;
-
-  }
-
-  /* mouse over link */
-a:hover {
-  color: #23212D;
-}
-
-  }
-</style>

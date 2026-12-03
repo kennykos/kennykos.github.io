@@ -141,7 +141,10 @@ def main():
         file.write(TAB_HEADER)
         for i, award in enumerate(awards_data):
             year = award["year"]
-            info = markdown_to_latex(f"{award["issuer"]} {award["name"]}, *{award["result"]}*")
+            if "result" in award.keys():
+                info = markdown_to_latex(f"{award["issuer"]} {award["name"]}, *{award["result"]}*")
+            else:
+                info = markdown_to_latex(f"{award["issuer"]} {award["name"]}")
             file.write(rf"{year} & {info} \\")
         file.write(TAB_FOOTER)
 
