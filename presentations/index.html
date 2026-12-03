@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  
+    
+      <title>Presentations | Gabriel Kosmacher</title>
+    
+  
+  <meta name="description" content="Gabriel Kosmacher’s research, publications, and writing.">
+
+  <link rel="stylesheet" type="text/css" href="/assets/css/main.css">
+  <link rel="stylesheet" type="text/css" href="/assets/css/fonts-et-book.css">
+  <link rel="stylesheet" type="text/css" href="/assets/css/fonts-lato.css">
+  <link rel="stylesheet" type="text/css" href="/assets/css/latex.css">
+
+  <link rel="canonical" href="https://kennykos.github.io/presentations/">
+
+  <link type="application/atom+xml" rel="alternate" href="https://kennykos.github.io/feed.xml" title="Gabriel Kosmacher" />
+  <link rel="icon" href="/assets/img/favicon.ico">
+  
+  
+  
+  
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LQHVMSJM7W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-LQHVMSJM7W');
+    </script>
+  
+</head>
+
+  <body >
+    <header>
+  <nav class="group" aria-label="Main navigation">
+    <ul>
+      
+      
+        <li><a href="/">Home</a></li>
+      
+        <li><a href="/publications/">Publications</a></li>
+      
+        <li><a href="/presentations/" class="active" aria-current="page">Presentations</a></li>
+      
+        <li><a href="/repositories/">Repositories</a></li>
+      
+        <li><a href="/cv/">CV</a></li>
+      
+    </ul>
+  </nav>
+</header>
+
+    <article class="group">
+      <h1>Presentations</h1>
+<p class="subtitle"></p>
+<p class="margin-maker"/>
+
+<h2>Conference Talks</h2>
+<h3>2026</h3>
+<ol class="bibliography"><li><span id="IEEEcluster26">Kosmacher, G., Phipps, E. T., &amp; Rajamanickam, S. (2026). <i>A Performance Portable Matrix Free Dense MTTKRP in GenTen</i>. IEEE International Conference on Cluster Computing.</span>
+
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+    
+    <a href="/assets/pdf/cluster26_mttkrp_slides.pdf">Slides</a>
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+
+</li></ol>
+
+<h3>2025</h3>
+<ol class="bibliography"><li><span id="HPSFcon25">Kosmacher, G. (2025). <i>Performance Portable Fast Ewald Summation</i>. High Performance Software Foundation Conference. https://youtu.be/gZ2Pi5LSP6M?feature=shared</span>
+
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+    
+    <a href="/assets/pdf/hpsfcon25_pyse.pdf">Slides</a>
+  
+
+  
+  
+
+  
+  
+
+  
+  
+    
+    <a href="https://youtu.be/gZ2Pi5LSP6M?feature=shared">Video</a>
+  
+
+<details><summary>Abstract</summary>
+    We present a performance portable implementation of the Spectral Ewald method, employing shared memory and streaming parallelism to rapidly evaluate periodic two-body potentials in Stokes flow. The method splits dense particle evaluation into near-field and far-field components, where the near-field is singular and the far-field decays rapidly in Fourier space. Far-field interactions resemble a Nonuniform Fast Fourier Transform: source potentials are interpolated onto a uniform grid (p2g), an ndFFT is applied, Fourier potentials are scaled, an ndIFFT is applied, and the potentials are interpolated back (g2p). The p2g, g2p, and near-field (p2p) interactions use Kokkos hierarchical parallelism with scratch-pad memory and thread-vector range reductions.
+    </details>
+</li></ol>
+
+
+
+    </article>
+    <span class="print-footer">Presentations - Gabriel Kosmacher</span>
+    <footer class="page-footer">
+  <div class="credits faded">
+    <span>&copy; 2026
+      
+        <a href="mailto:gkosmacher01@gmail.com">Gabriel Kosmacher</a>
+      
+    </span>
+  </div>
+</footer>
+
+  </body>
+</html>

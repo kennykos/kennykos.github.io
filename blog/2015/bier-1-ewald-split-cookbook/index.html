@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  
+    
+      <title>a post with formatting and links | by Gabriel Kosmacher</title>
+    
+  
+  <meta name="description" content="BIER: Volume I Issue 1An Ewald Split Cookbook">
+
+  <link rel="stylesheet" type="text/css" href="/assets/css/main.css">
+  <link rel="stylesheet" type="text/css" href="/assets/css/fonts-et-book.css">
+  <link rel="stylesheet" type="text/css" href="/assets/css/fonts-lato.css">
+  <link rel="stylesheet" type="text/css" href="/assets/css/latex.css">
+
+  <link rel="canonical" href="https://kennykos.github.io/blog/2015/bier-1-ewald-split-cookbook/">
+
+  <link type="application/atom+xml" rel="alternate" href="https://kennykos.github.io/feed.xml" title="Gabriel Kosmacher" />
+  <link rel="icon" href="/assets/img/favicon.ico">
+  
+  
+  
+  
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LQHVMSJM7W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-LQHVMSJM7W');
+    </script>
+  
+</head>
+
+  <body >
+    <header>
+  <nav class="group" aria-label="Main navigation">
+    <ul>
+      
+      
+        <li><a href="/">Home</a></li>
+      
+        <li><a href="/publications/">Publications</a></li>
+      
+        <li><a href="/presentations/">Presentations</a></li>
+      
+        <li><a href="/repositories/">Repositories</a></li>
+      
+        <li><a href="/cv/">CV</a></li>
+      
+    </ul>
+  </nav>
+</header>
+
+    <article class="group">
+      <h1>a post with formatting and links</h1>
+<p class="subtitle">March 15, 2015</p>
+<h1 id="bier-volume-i-issue-1">BIER: Volume I Issue 1</h1>
+<h2 id="an-ewald-split-cookbook">An Ewald Split Cookbook</h2>
+
+<p>… intro …
+… TODO: stokes dmk fligs M and R definition, why? …</p>
+
+<p>Algebraically, Ewald summation splits a kernel operator $\boldsymbol{K} = \gamma\star\boldsymbol{K} + (1-\gamma)\star \boldsymbol{K}$ into a mollified kernel $\boldsymbol{M} = (1-\gamma)\star\boldsymbol{K}$, a smooth operator with spectral decay, and a residual kernel $\boldsymbol{R} = \gamma \star \boldsymbol{K}$, which has compact support when resolved to any finite precision; $\gamma$ is the <em>mollifier</em>, an even function on $[-1,1]$ with $\gamma(0)=1$ (other regularity constrains may be enforced for specific kernels). For kernels with known representation in Fourier space, it is convenient to derive the residual kernel via its Fourier representation $\widehat{\boldsymbol{R}} = \widehat{\gamma}\widehat{\boldsymbol{K}}$; in cases where the kernel has a singularity in Fourier space (e.g., power kernels $1/r^\alpha$), Jiang and Greengard <a href="#ref3">[3; Section 4.6]</a> propose a procedure to numerically calculate $\boldsymbol{R}$ by setting $\widehat\gamma=0$ outside some cutoff radius $r_c$ and computing the inverse radial Fourier transform with a quadrature rule.</p>
+
+<p>For a representative example, consider Ewald’s original split <a href="#ref1">[1]</a> of the Poisson Kernel $\boldsymbol{K} = \frac{1}{4\pi r}$, which takes<sup id="fnref:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup> $\gamma = \frac{1}{\xi\sqrt{\pi}}\exp(-r^2/\xi^2)$, hence $\boldsymbol{M} = \frac{\mathrm{erfc}(r/\xi)}{4\pi r}$ $\boldsymbol{R} = \frac{\mathrm{erf}(r/\xi)}{4\pi r}$; in Fourier space, the residual kernel is given by $\widehat{\boldsymbol{R}}= \exp(-k^2\xi^2/4)/{k^2}$, where $\widehat{\gamma} = \exp(-k^2\xi^2/4)$ and $\widehat{\boldsymbol{K}} = 1/k^2$.</p>
+
+<h1 id="references">References</h1>
+<p><a id="ref1"></a>[1] Ewald, P.P. (1921), Die Berechnung optischer und    elektrostatischer Gitterpotentiale. Ann. Phys., 369: 253-287. https://doi.org/10.1002/andp.19213690304</p>
+
+<p><a id="ref2"></a>[2] Ludvig af Klinteberg, Leslie Greengard, Shidong Jiang, Anna-Karin Tornberg,
+Fast summation of Stokes potentials using a new kernel-splitting in the DMK framework, Journal of Computational Physics, Volume 559, 2026, 114892, ISSN 0021-9991, https://doi.org/10.1016/j.jcp.2026.114892.</p>
+
+<p><a id="ref3"></a>[3] Jiang, S. and Greengard, L. (2025), A dual-space multilevel kernel-splitting framework for discrete and continuous convolution. Comm. Pure Appl. Math., 78: 1086-1143. https://doi.org/10.1002/cpa.22240</p>
+
+<div class="footnotes" role="doc-endnotes">
+  <ol>
+    <li id="fn:1">
+      <p>Ewald’s original paper has no such mentions of an algebraic split; our understanding as such is <em>ex post facto</em>. <a href="#fnref:1" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+  </ol>
+</div>
+
+<a href="/blog/tag/formatting/">formatting</a> <a href="/blog/tag/links/">links</a> 
+<a href="/blog/category/sample-posts/">sample-posts</a> 
+<p><a href="/blog/">← All posts</a></p>
+
+
+
+    </article>
+    <span class="print-footer">a post with formatting and links - March 15, 2015 - Gabriel Kosmacher</span>
+    <footer class="page-footer">
+  <div class="credits faded">
+    <span>&copy; 2026
+      
+        <a href="mailto:gkosmacher01@gmail.com">Gabriel Kosmacher</a>
+      
+    </span>
+  </div>
+</footer>
+
+  </body>
+</html>
