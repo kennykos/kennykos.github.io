@@ -1,3 +1,36 @@
+body {
+  background-color: #fff;
+  color: #111;
+}
+
+a:link, a:visited {
+  color: #0056b3;
+  background: none;
+  text-shadow: none;
+  text-decoration: underline;
+}
+
+header > nav a:link, header > nav a:visited {
+  color: #111;
+  text-decoration: none;
+}
+
+.homepage-profile {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  margin: 1.4rem 0;
+
+  img { max-width: 100%; height: auto; }
+}
+
+.homepage-links {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  font-size: 1.4rem;
+}
+
 // The PDF uses a narrow label column beside each CV entry.
 .cv-table {
   border-collapse: collapse;
@@ -48,5 +81,7 @@
 }
 
 @media (max-width: 760px) {
+  .homepage-profile { gap: 1rem; }
+  .homepage-profile img { width: min(240px, 50%); }
   .quote-box { width: 100%; }
 }

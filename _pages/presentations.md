@@ -3,7 +3,7 @@ layout: page
 permalink: /presentations/
 title: Presentations
 years: [2026, 2025]
-nav_exclude: false
+nav_exclude: true
 weight: 2
 ---
 
