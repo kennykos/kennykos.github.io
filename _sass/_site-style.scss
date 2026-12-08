@@ -13,6 +13,13 @@ a:link, a:visited {
 header > nav a:link, header > nav a:visited {
   color: #111;
   text-decoration: none;
+  border: 1px solid #777;
+  padding: .4rem .8rem;
+  margin-right: .5rem;
+}
+
+header > nav a.active:link, header > nav a.active:visited {
+  background: #e2e2e2;
 }
 
 .homepage-profile {
