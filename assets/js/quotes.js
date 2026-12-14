@@ -1,3 +1,4 @@
+(function () {
 const quotes = document.querySelectorAll('#homepage-quotes blockquote');
 if (quotes.length > 1) {
   const button = document.querySelector('.quote-box button');
@@ -11,3 +12,4 @@ if (quotes.length > 1) {
   });
   button.hidden = false;
 }
+}());
