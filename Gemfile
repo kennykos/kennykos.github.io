@@ -1,5 +1,6 @@
 source 'https://rubygems.org'
 
+gem 'bigdecimal'
 gem 'jekyll', '~> 4.3'
 gem 'jekyll-theme-tufte', '~> 0.3.0'
 gem 'jekyll-archives'

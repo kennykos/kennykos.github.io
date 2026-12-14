@@ -3,6 +3,34 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
+  <script>
+    (function () {
+      var backgrounds = [
+        {% for file in site.static_files %}
+          {% assign extension = file.extname | downcase %}
+          {% if file.path contains '/assets/backgrounds/' %}
+            {% if extension == '.jpg' or extension == '.jpeg' or extension == '.png' or extension == '.webp' or extension == '.avif' or extension == '.gif' %}
+              {{ file.path | relative_url | jsonify }},
+            {% endif %}
+          {% endif %}
+        {% endfor %}
+      ];
+      if (backgrounds.length) {
+        var previous, keepBackground;
+        try {
+          previous = sessionStorage.getItem('site-background');
+          keepBackground = sessionStorage.getItem('keep-site-background') === '1';
+          sessionStorage.removeItem('keep-site-background');
+        } catch (error) { /* Storage may be unavailable. */ }
+        var choices = backgrounds.filter(function (image) { return image !== previous; });
+        if (!choices.length) choices = backgrounds;
+        var image = keepBackground && backgrounds.indexOf(previous) !== -1 ? previous : choices[Math.floor(Math.random() * choices.length)];
+        try { sessionStorage.setItem('site-background', image); } catch (error) { /* Keep this page's choice. */ }
+        document.documentElement.style.backgroundImage = 'url(' + JSON.stringify(image) + ')';
+      }
+    }());
+  </script>
+
   {% if page.head_title %}
     <title>{{ page.head_title }}</title>
   {% else %}
@@ -18,6 +46,7 @@
   <link rel="stylesheet" type="text/css" href="{{ "/assets/css/fonts-et-book.css" | prepend: site.baseurl }}">
   <link rel="stylesheet" type="text/css" href="{{ "/assets/css/fonts-lato.css" | prepend: site.baseurl }}">
   <link rel="stylesheet" type="text/css" href="{{ "/assets/css/latex.css" | prepend: site.baseurl }}">
+  <script defer src="{{ '/assets/js/navigation.js' | relative_url }}"></script>
 
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
 

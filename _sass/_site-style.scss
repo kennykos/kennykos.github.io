@@ -1,4 +1,14 @@
+html {
+  background: #e2e2e2 center / cover fixed no-repeat;
+}
+
 body {
+  box-sizing: border-box;
+  width: 78%;
+  max-width: 1200px;
+  margin-top: 9rem;
+  margin-bottom: 2rem;
+  border: 2px solid #000;
   background-color: #fff;
   color: #111;
 }
@@ -88,7 +98,9 @@ header > nav a.active:link, header > nav a.active:visited {
 }
 
 @media (max-width: 760px) {
+  body { width: 90%; margin-top: 4rem; margin-bottom: 1rem; }
   .homepage-profile { gap: 1rem; }
   .homepage-profile img { width: min(240px, 50%); }
   .quote-box { width: 100%; }
 }
+
