@@ -5,6 +5,9 @@
 
   <script>
     (function () {
+      try {
+        if (localStorage.getItem('site-content-translucent') === '1') document.documentElement.classList.add('content-translucent');
+      } catch (error) { /* Storage may be unavailable. */ }
       var backgrounds = [
         {% for file in site.static_files %}
           {% assign extension = file.extname | downcase %}
@@ -15,19 +18,14 @@
           {% endif %}
         {% endfor %}
       ];
-      if (backgrounds.length) {
-        var previous, keepBackground;
-        try {
-          previous = sessionStorage.getItem('site-background');
-          keepBackground = sessionStorage.getItem('keep-site-background') === '1';
-          sessionStorage.removeItem('keep-site-background');
-        } catch (error) { /* Storage may be unavailable. */ }
-        var choices = backgrounds.filter(function (image) { return image !== previous; });
-        if (!choices.length) choices = backgrounds;
-        var image = keepBackground && backgrounds.indexOf(previous) !== -1 ? previous : choices[Math.floor(Math.random() * choices.length)];
-        try { sessionStorage.setItem('site-background', image); } catch (error) { /* Keep this page's choice. */ }
-        document.documentElement.style.backgroundImage = 'url(' + JSON.stringify(image) + ')';
-      }
+      if (!backgrounds.length) return;
+      var now = new Date();
+      var day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
+      var selected;
+      try { selected = localStorage.getItem('site-background-choice'); } catch (error) { /* Storage may be unavailable. */ }
+      var image = backgrounds.indexOf(selected) !== -1 ? selected : backgrounds[day % backgrounds.length];
+      document.documentElement.style.backgroundImage = 'url(' + JSON.stringify(image) + ')';
+      window.siteBackground = { images: backgrounds, selected: backgrounds.indexOf(selected) !== -1 ? selected : '' };
     }());
   </script>
 
@@ -46,6 +44,7 @@
   <link rel="stylesheet" type="text/css" href="{{ "/assets/css/fonts-et-book.css" | prepend: site.baseurl }}">
   <link rel="stylesheet" type="text/css" href="{{ "/assets/css/fonts-lato.css" | prepend: site.baseurl }}">
   <link rel="stylesheet" type="text/css" href="{{ "/assets/css/latex.css" | prepend: site.baseurl }}">
+  <script defer src="{{ '/assets/js/theme-bar.js' | relative_url }}"></script>
   <script defer src="{{ '/assets/js/navigation.js' | relative_url }}"></script>
 
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">

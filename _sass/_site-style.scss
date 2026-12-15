@@ -11,7 +11,10 @@ body {
   border: 2px solid #000;
   background-color: #fff;
   color: #111;
+  overflow-wrap: anywhere;
 }
+
+html.content-translucent body { background-color: rgba(255, 255, 255, .88); }
 
 a:link, a:visited {
   color: #0056b3;
@@ -104,3 +107,48 @@ header > nav a.active:link, header > nav a.active:visited {
   .quote-box { width: 100%; }
 }
 
+.theme-bar {
+  box-sizing: border-box;
+  width: 55%;
+  margin: 1rem 0;
+  padding: .5rem;
+  border: 1px solid #111;
+  background: #fff;
+}
+
+.theme-heading {
+  margin: 0 0 .5rem;
+  font-size: 1.3rem;
+  font-style: normal;
+  font-weight: 400;
+  text-align: center;
+}
+
+.theme-options {
+  display: flex;
+  gap: .4rem;
+  overflow-x: auto;
+  padding: 2px;
+
+  button { flex: 0 0 4rem; padding: 0; border: 2px solid transparent; background: #eee; cursor: pointer; }
+  button[aria-pressed="true"] { border-color: #111; }
+  button:focus-visible { outline: 2px solid #0056b3; outline-offset: 2px; }
+  img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+}
+
+.theme-translucent {
+  display: block;
+  margin: .5rem auto 0;
+  padding: .3rem .6rem;
+  border: 1px solid #777;
+  background: #e2e2e2;
+  color: #111;
+  font: inherit;
+  cursor: pointer;
+
+  &[aria-pressed="true"] { border-color: #111; }
+  &:focus-visible { outline: 2px solid #0056b3; outline-offset: 2px; }
+}
+
+@media (max-width: 760px) { .theme-bar { width: 100%; } }
+@media print { .theme-bar { display: none; } }
