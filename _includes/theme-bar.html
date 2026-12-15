@@ -1,0 +1,13 @@
+<aside class="theme-bar" aria-label="Background theme">
+  <h2 class="theme-heading">Select Theme</h2>
+  <div class="theme-options" role="group" aria-label="Choose a background">
+    {% for file in site.static_files %}
+      {% assign extension = file.extname | downcase %}
+      {% if file.path contains '/assets/backgrounds/' %}
+        {% if extension == '.jpg' or extension == '.jpeg' or extension == '.png' or extension == '.webp' or extension == '.avif' or extension == '.gif' %}
+          <button type="button" data-theme-choice="{{ file.path | relative_url | escape }}" aria-label="{{ file.basename | replace: '_', ' ' | replace: '-', ' ' | escape }}" aria-pressed="false"><img src="{{ file.path | relative_url }}" alt="" loading="lazy"></button>
+        {% endif %}
+      {% endif %}
+    {% endfor %}
+  </div>
+</aside>

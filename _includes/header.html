@@ -8,3 +8,5 @@
     </ul>
   </nav>
 </header>
+
+{% unless page.url == '/' %}{% include theme-bar.html %}{% endunless %}

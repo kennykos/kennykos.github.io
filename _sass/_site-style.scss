@@ -105,3 +105,34 @@ header > nav a.active:link, header > nav a.active:visited {
   .quote-box { width: 100%; }
 }
 
+.theme-bar {
+  box-sizing: border-box;
+  width: 55%;
+  margin: 1rem 0;
+  padding: .5rem;
+  border: 1px solid #111;
+  background: #fff;
+}
+
+.theme-heading {
+  margin: 0 0 .5rem;
+  font-size: 1.3rem;
+  font-style: normal;
+  font-weight: 400;
+  text-align: center;
+}
+
+.theme-options {
+  display: flex;
+  gap: .4rem;
+  overflow-x: auto;
+  padding: 2px;
+
+  button { flex: 0 0 4rem; padding: 0; border: 2px solid transparent; background: #eee; cursor: pointer; }
+  button[aria-pressed="true"] { border-color: #111; }
+  button:focus-visible { outline: 2px solid #0056b3; outline-offset: 2px; }
+  img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+}
+
+@media (max-width: 760px) { .theme-bar { width: 100%; } }
+@media print { .theme-bar { display: none; } }

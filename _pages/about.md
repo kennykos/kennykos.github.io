@@ -42,3 +42,5 @@ and I specialize in designing and implementing performance portable algorithms (
 </div>
 <script src="{{ '/assets/js/quotes.js' | relative_url }}" defer></script>
 {% endif %}
+
+{% include theme-bar.html %}
