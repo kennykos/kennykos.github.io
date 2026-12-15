@@ -1,9 +1,0 @@
----
-layout: default
----
-<h1>{% if page.type == "year" %}{{ page.date | date: "%Y" }}{% else %}{{ page.title }}{% endif %}</h1>
-<ul>
-{% for post in page.posts %}
-  <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> · {{ post.date | date: "%B %-d, %Y" }}</li>
-{% endfor %}
-</ul>

@@ -1,0 +1,30 @@
+[0] Config.pm:328> INFO - This is Biber 2.21
+[0] Config.pm:331> INFO - Logfile is 'main.blg'
+[48] biber:342> INFO - === Tue Dec 15, 2026, 13:16:50
+[68] Biber.pm:421> INFO - Reading 'main.bcf'
+[115] Biber.pm:999> INFO - Using all citekeys in bib section 0
+[137] Biber.pm:4487> INFO - Processing section 0
+[144] Biber.pm:4678> INFO - Looking for bibtex file '../../_bibliography/papers.bib' for section 0
+[145] bibtex.pm:1713> INFO - LaTeX decoding ...
+[154] bibtex.pm:1519> INFO - Found BibTeX data source '../../_bibliography/papers.bib'
+[225] Biber.pm:4678> INFO - Looking for bibtex file '../../_bibliography/presentations.bib' for section 0
+[226] bibtex.pm:1713> INFO - LaTeX decoding ...
+[229] bibtex.pm:1519> INFO - Found BibTeX data source '../../_bibliography/presentations.bib'
+[249] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[249] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[250] Biber.pm:4307> INFO - Sorting list 'ydnt/global/7FC56270E7A70FA81A5935B72EACBE29/global/global/global' of type 'entry' with template 'ydnt' and locale 'en-US'
+[250] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[269] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[269] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[269] Biber.pm:4307> INFO - Sorting list 'ydnt/global/4BAEE84AF7A92177C9064DDC2FC010CE/global/global/global' of type 'entry' with template 'ydnt' and locale 'en-US'
+[269] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[285] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[285] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[285] Biber.pm:4307> INFO - Sorting list 'ydnt/global/B9ECE18C950AFBFA6B0FDBFA4FF731D3/global/global/global' of type 'entry' with template 'ydnt' and locale 'en-US'
+[285] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[299] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[299] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[299] Biber.pm:4307> INFO - Sorting list 'ydnt/global//global/global/global' of type 'entry' with template 'ydnt' and locale 'en-US'
+[299] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[305] bbl.pm:676> INFO - Writing 'main.bbl' with encoding 'UTF-8'
+[317] bbl.pm:779> INFO - Output to main.bbl

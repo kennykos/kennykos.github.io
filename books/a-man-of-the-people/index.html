@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('site-content-translucent') === '1') document.documentElement.classList.add('content-translucent');
+      } catch (error) { /* Storage may be unavailable. */ }
+      var backgrounds = [
+        
+          
+          
+        
+          
+          
+            
+              "/assets/backgrounds/7588977a57a1b0b20d8db6085fc4c7921abe7fcf-1598x1596.avif",
+            
+          
+        
+          
+          
+            
+              "/assets/backgrounds/Die_Zwitscher-Maschine_(Twittering_Machine).jpg",
+            
+          
+        
+          
+          
+            
+              "/assets/backgrounds/Egon_Schiele_-_H%C3%A4user_am_Fluss.jpg",
+            
+          
+        
+          
+          
+            
+              "/assets/backgrounds/Honor%C3%A9_Daumier_031.jpg",
+            
+          
+        
+          
+          
+            
+              "/assets/backgrounds/d49b92402d67a9f2d1305281816f2330c9244687-3000x3022.avif",
+            
+          
+        
+          
+          
+            
+              "/assets/backgrounds/egon_schiele_sunflower.jpg",
+            
+          
+        
+          
+          
+            
+              "/assets/backgrounds/wp7785530-georgia-okeeffe-wallpapers.jpg",
+            
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+          
+          
+        
+      ];
+      if (!backgrounds.length) return;
+      var now = new Date();
+      var day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
+      var selected;
+      try { selected = localStorage.getItem('site-background-choice'); } catch (error) { /* Storage may be unavailable. */ }
+      var image = backgrounds.indexOf(selected) !== -1 ? selected : backgrounds[day % backgrounds.length];
+      document.documentElement.style.backgroundImage = 'url(' + JSON.stringify(image) + ')';
+      window.siteBackground = { images: backgrounds, selected: backgrounds.indexOf(selected) !== -1 ? selected : '' };
+    }());
+  </script>
+
+  
+    
+      <title>A Man of the People | Gabriel Kosmacher</title>
+    
+  
+  <meta name="description" content="Chinua Achebe’s A Man of the People is an entertaining story pitting Odili, a young and vivacious teacher against Chief Nanga, an established and cunning pol...">
+
+  <link rel="stylesheet" type="text/css" href="/assets/css/main.css">
+  <link rel="stylesheet" type="text/css" href="/assets/css/fonts-et-book.css">
+  <link rel="stylesheet" type="text/css" href="/assets/css/fonts-lato.css">
+  <link rel="stylesheet" type="text/css" href="/assets/css/latex.css">
+  <script defer src="/assets/js/theme-bar.js"></script>
+  <script defer src="/assets/js/navigation.js"></script>
+
+  <link rel="canonical" href="https://kennykos.github.io/books/a-man-of-the-people/">
+
+  <link type="application/atom+xml" rel="alternate" href="https://kennykos.github.io/feed.xml" title="Gabriel Kosmacher" />
+  <link rel="icon" href="/assets/img/favicon.ico">
+  
+  
+  
+  
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LQHVMSJM7W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-LQHVMSJM7W');
+    </script>
+  
+</head>
+
+  <body >
+    <header>
+  <nav class="group" aria-label="Main navigation">
+    <ul>
+      
+      
+        <li><a href="/">Home</a></li>
+      
+        <li><a href="/cv/">CV</a></li>
+      
+    </ul>
+  </nav>
+</header>
+
+    <article class="group">
+      <h1>A Man of the People</h1>
+<p class="subtitle"></p>
+<p class="margin-maker"/>
+
+<p>By Chinua Achebe</p>
+
+<figure><img src="/assets/covers/a-man-of-the-people.jpg" width="200" loading="lazy" alt="Cover of A Man of the People"></figure>
+<p>Finished</p>
+<p>Chinua Achebe’s A Man of the People is an entertaining story pitting Odili, a young and vivacious teacher against Chief Nanga, an established and cunning political minister. The tale is filled with biting and comic political and class satire, garnished with apt proverbs (Achebe rivals Wu Ch’êng-ên’s Monkey in this regard) and finished with an intoxicating story of love and revenge.</p>
+
+<p>Achebe’s main characters shine: Chief Nanga’s charisma, wisdom, greed, and promiscuity make the perfect despicable antagonist, while Odili’s energy, eagerness, knowledge and affection make a truly endearing protagonist. Yet as a great author does, Achebe solidifies his work as unimpeachable by supporting Odili and Nanga with an eclectic supporting case, placing them in a history rife with action and generational disillusionment, and contrasting the rural and urban environments to spur universal unrest.</p>
+
+<p>A Man of the People’s greatness ultimately lies in its timelessness: history is rife with cycles of men with the ability to lead grasping power and maintaining that power by any means necessary, only to have that power challenged by men with nothing to lose, a powerful story to tell and a people waiting for something to hear.</p>
+
+<p><a href="/books/">← Library</a></p>
+
+
+    </article>
+    <span class="print-footer">A Man of the People - June 25, 2023 - Gabriel Kosmacher</span>
+    <footer class="page-footer">
+  <div class="credits faded">
+    <span>&copy; 2026
+      
+        <a href="mailto:gkosmacher01@gmail.com">Gabriel Kosmacher</a>
+      
+    </span>
+  </div>
+</footer>
+
+  </body>
+</html>

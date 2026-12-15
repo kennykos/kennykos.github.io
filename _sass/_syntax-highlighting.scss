@@ -1,9 +1,0 @@
-@use "sass:meta";
-
-@media (prefers-color-scheme: dark) {
-  @include meta.load-css("_style_base16.monokai.dark");
-}
-
-@media (prefers-color-scheme: light) {
-  @include meta.load-css("_style_github");
-}
