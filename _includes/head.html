@@ -5,6 +5,9 @@
 
   <script>
     (function () {
+      try {
+        if (localStorage.getItem('site-content-translucent') === '1') document.documentElement.classList.add('content-translucent');
+      } catch (error) { /* Storage may be unavailable. */ }
       var backgrounds = [
         {% for file in site.static_files %}
           {% assign extension = file.extname | downcase %}
